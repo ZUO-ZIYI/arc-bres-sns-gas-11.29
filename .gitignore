@@ -1,0 +1,39 @@
+# Local credentials and account configuration
+.env
+.env.*
+!.env.example
+.clasp.json
+.clasprc.json
+config-properties*.json
+!config-properties.example.json
+credentials*
+secrets*
+*token-backup*
+*properties-backup*
+*-private.*
+private-evidence/
+
+# Personal spreadsheets, publishing assets and actual run evidence
+online-*
+*.csv
+*.tsv
+*.xlsx
+*.xls
+*.jpg
+*.jpeg
+*.png
+*.pdf
+*.zip
+
+# Local development and packaging artifacts are not part of the public install
+node_modules/
+release/
+Members1129.gs
+build1129.cjs
+prepare-tests1129.cjs
+harness1129.cjs
+verify1129-*.cjs
+package1129.cjs
+PROJECT_NOTES.md
+.DS_Store
+Thumbs.db
